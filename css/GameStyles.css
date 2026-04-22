@@ -1,0 +1,30 @@
+body{
+    background-color: whitesmoke;
+}
+.style{
+    text-align: left;
+    padding: 15px;
+    word-spacing: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 800;
+    font-size: 18px;
+}
+.style a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.style a:hover{
+    background-color: rgb(234, 153, 180);
+    color: whitesmoke;
+    padding: 10px;
+    border-radius: 5px;
+}
+.header{
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    background-color: lightblue;
+    background-size: cover;
+    background-position: center;
+}

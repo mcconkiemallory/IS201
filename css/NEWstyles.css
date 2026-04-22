@@ -1,0 +1,98 @@
+body{
+    background-color: lightcyan;
+}
+.style{
+    text-align: left;
+    padding: 15px;
+    word-spacing: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 800;
+    font-size: 18px;
+}
+.style a{
+    text-decoration: none;
+    color: palevioletred;
+}
+.style a:hover{
+    background-color: rgb(230, 159, 183);
+    color: whitesmoke;
+    padding: 10px;
+    border-radius: 5px;
+}
+.header{
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    background-image: url(../assets/img/Flowerfield.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+}
+.list{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    text-align: left;
+    padding-left: 40%;
+}
+img{
+    width: auto;
+    height: 500px;
+    text-align: center;
+}
+.gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.flower {
+    text-align: center;
+}
+
+.flower img {
+    width: 420px;
+    display: block;
+}
+.link{
+    text-align: left;
+    padding: 15px;
+    word-spacing: 3px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 800;
+    font-size: 18px;
+}
+.link a{
+    text-decoration: none;
+    color: palevioletred;
+}
+.link a:hover{
+    background-color: rgb(230, 159, 183);
+    color: whitesmoke;
+    padding: 10px;
+    border-radius: 5px;}
+
+.video{
+    padding-bottom: 60%;
+    position: relative;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    padding-left: 60%;   
+}
+.video iframe{
+    position: absolute;
+    top: 0;
+    left: 25%;
+    right: 50%;
+    width: 50%;
+    height: 50%;
+}
+.vid{
+    text-align: center;
+}
+.tab{
+    width: 80%;
+    height: auto;
+    padding-left: 10%;
+}
